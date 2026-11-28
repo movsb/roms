@@ -244617,17 +244617,23 @@ rom_import_exclusions:
   reason: "historical-dat-redundant: mame2003-plus.xml"
   original_name: shiryu2.zip
   created_at: 1795878299
+- id: 8275
+  platform_id: 2
+  fingerprint: 4f1372eb9c2d2d7dcfdfb75827c291f9970716a5fe6ed58d33872851e1ef9968
+  reason: unwanted overdump 虽然镜像不同
+  original_name: 热血篮球.nes
+  created_at: 1795890569
 sqlite_sequence:
 - name: assets
-  seq: 143713
+  seq: 143715
 - name: blobs
-  seq: 328471
+  seq: 328473
 - name: entries
   seq: 924331
 - name: games
   seq: 86398
 - name: names
-  seq: 266362
+  seq: 266367
 - name: options
   seq: 7
 - name: platforms
@@ -244635,7 +244641,7 @@ sqlite_sequence:
 - name: releases
   seq: 105330
 - name: rom_import_exclusions
-  seq: 8274
+  seq: 8275
 - name: rom_sets
   seq: 317531
 - name: series
