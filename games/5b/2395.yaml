@@ -42,61 +42,6 @@ releases:
     name: v117, 港版
   assets:
   - asset:
-      id: 2384
-      kind: 3
-      kind_id: 2395
-      type: 1
-      name: kov.zip
-      format: 2
-      size: 21034552
-      debug: kov.zip
-    entries:
-    - id: 38935
-      asset_id: 2384
-      name: a0600.rom
-      size: 8388608
-      blob_id: 25838
-    - id: 38936
-      asset_id: 2384
-      name: a0601.rom
-      size: 8388608
-      blob_id: 25839
-    - id: 38937
-      asset_id: 2384
-      name: a0602.rom
-      size: 8388608
-      blob_id: 25840
-    - id: 38938
-      asset_id: 2384
-      name: a0603.rom
-      size: 4194304
-      blob_id: 25841
-    - id: 38939
-      asset_id: 2384
-      name: b0600.rom
-      size: 8388608
-      blob_id: 25842
-    - id: 38940
-      asset_id: 2384
-      name: b0601.rom
-      size: 4194304
-      blob_id: 25843
-    - id: 38941
-      asset_id: 2384
-      name: m0600.rom
-      size: 4194304
-      blob_id: 25844
-    - id: 38942
-      asset_id: 2384
-      name: p0600.117
-      size: 4194304
-      blob_id: 25845
-    - id: 38943
-      asset_id: 2384
-      name: t0600.rom
-      size: 8388608
-      blob_id: 25846
-  - asset:
       id: 2407
       kind: 3
       kind_id: 2395
@@ -327,6 +272,7 @@ releases:
       kind_id: 2396
       type: 1
       name: kov111.zip
+      description: "历史 ROM set 清单匹配证据（不表示当前模拟器可运行）：\n文件名、大小、CRC32 完整匹配；已核对父集/BIOS 依赖。historical: 版本标识包含 DAT 快照、打包布局及清单指纹，不是新的模拟器发行版本。\n[\n  {\n    \"emulator\": \"fba\",\n    \"version\": \"historical:0.2.97.44@f352e309bf787071/split/406b1a93c0f8958d\",\n    \"short_name\": \"kov111\",\n    \"layout\": \"split\",\n    \"dat_header_version\": \"0.2.97.44\",\n    \"dat_sha256\": \"f352e309bf787071465e74f66119df334889f34b18e10e72691895440bf42c7b\",\n    \"manifest_sha256\": \"406b1a93c0f8958de024a4df87294ab8cb9c51df529da96c664eaf9a1b6f8bdc\",\n    \"source_file\": \"fba-2018-Q4.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/fbalpha/c900233a12e8c39d40854de8b085fa614b3d01c7/dats/FB%20Alpha%20%28ClrMame%20Pro%20XML%2C%20Arcade%20only%29.dat\"\n  },\n  {\n    \"emulator\": \"fba\",\n    \"version\": \"historical:0.2.97.44@598a860c83b8d620/split/406b1a93c0f8958d\",\n    \"short_name\": \"kov111\",\n    \"layout\": \"split\",\n    \"dat_header_version\": \"0.2.97.44\",\n    \"dat_sha256\": \"598a860c83b8d6208e8b1e1e7ddb9fca468fda2858a6582c2ef388103074494d\",\n    \"manifest_sha256\": \"406b1a93c0f8958de024a4df87294ab8cb9c51df529da96c664eaf9a1b6f8bdc\",\n    \"source_file\": \"fba-2019-Q1.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/fbalpha/dcf9f9ef9e178a821ff9d84c32cd5c447e4a3cbf/dats/FB%20Alpha%20%28ClrMame%20Pro%20XML%2C%20Arcade%20only%29.dat\"\n  },\n  {\n    \"emulator\": \"fba\",\n    \"version\": \"historical:0.2.97.44@2b29643c2d6d0615/split/406b1a93c0f8958d\",\n    \"short_name\": \"kov111\",\n    \"layout\": \"split\",\n    \"dat_header_version\": \"0.2.97.44\",\n    \"dat_sha256\": \"2b29643c2d6d0615e2091d1230f7ba11947609ec5b8ea656bf557cd6d5d1caf9\",\n    \"manifest_sha256\": \"406b1a93c0f8958de024a4df87294ab8cb9c51df529da96c664eaf9a1b6f8bdc\",\n    \"source_file\": \"fba-2019-Q2.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/fbalpha/4c80a879eebdb7abfab0b7ca1d06249e67d8463b/dats/FB%20Alpha%20%28ClrMame%20Pro%20XML%2C%20Arcade%20only%29.dat\"\n  }\n]"
       format: 2
       size: 1678896
       debug: kov111.zip
