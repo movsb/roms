@@ -42,7 +42,7 @@ releases:
       kind_id: 3303
       type: 1
       name: rainbow.zip
-      description: "历史 ROM set 清单匹配证据（不表示当前模拟器可运行）：\n文件名、大小、CRC32 完整匹配；已核对父集/BIOS 依赖。historical: 版本标识包含 DAT 快照、打包布局及清单指纹，不是新的模拟器发行版本。\n[\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003@14c39d8fa479e92d/split/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"split\",\n    \"dat_header_version\": \"mame2003\",\n    \"dat_sha256\": \"14c39d8fa479e92dbc28fa247b31e5cb0c17fe3d0459a1e8b5cb990c91b0927c\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003-plus.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/metadata/mame2003-plus.xml\"\n  },\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003@14c39d8fa479e92d/non-merged/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"non-merged\",\n    \"dat_header_version\": \"mame2003\",\n    \"dat_sha256\": \"14c39d8fa479e92dbc28fa247b31e5cb0c17fe3d0459a1e8b5cb990c91b0927c\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003-plus.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/metadata/mame2003-plus.xml\"\n  },\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003@14c39d8fa479e92d/full-non-merged/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"full-non-merged\",\n    \"dat_header_version\": \"mame2003\",\n    \"dat_sha256\": \"14c39d8fa479e92dbc28fa247b31e5cb0c17fe3d0459a1e8b5cb990c91b0927c\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003-plus.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/metadata/mame2003-plus.xml\"\n  },\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003.xml@dacf9d5739ddf386/split/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"split\",\n    \"dat_header_version\": \"mame2003.xml\",\n    \"dat_sha256\": \"dacf9d5739ddf386705bc703f7f70239ac61b8ab44c438f76f6658c7156da147\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-libretro/master/metadata/mame2003.xml\"\n  },\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003.xml@dacf9d5739ddf386/non-merged/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"non-merged\",\n    \"dat_header_version\": \"mame2003.xml\",\n    \"dat_sha256\": \"dacf9d5739ddf386705bc703f7f70239ac61b8ab44c438f76f6658c7156da147\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-libretro/master/metadata/mame2003.xml\"\n  },\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003.xml@dacf9d5739ddf386/full-non-merged/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"full-non-merged\",\n    \"dat_header_version\": \"mame2003.xml\",\n    \"dat_sha256\": \"dacf9d5739ddf386705bc703f7f70239ac61b8ab44c438f76f6658c7156da147\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-libretro/master/metadata/mame2003.xml\"\n  }\n]"
+      description: "历史 ROM set 最高匹配版本（不表示当前模拟器可运行）：\n[\n  {\n    \"emulator\": \"mame\",\n    \"version\": \"historical:mame2003.xml@dacf9d5739ddf386/non-merged/7f02fe67a9fca84a\",\n    \"short_name\": \"rainbow\",\n    \"layout\": \"non-merged\",\n    \"dat_header_version\": \"mame2003.xml\",\n    \"dat_sha256\": \"dacf9d5739ddf386705bc703f7f70239ac61b8ab44c438f76f6658c7156da147\",\n    \"manifest_sha256\": \"7f02fe67a9fca84a89783fa846537d2c38d9f026d36a54b4575d23fca8561ae2\",\n    \"source_file\": \"mame2003.xml\",\n    \"source_url\": \"https://raw.githubusercontent.com/libretro/mame2003-libretro/master/metadata/mame2003.xml\"\n  }\n]"
       format: 2
       size: 445332
       debug: rainbow.zip
@@ -109,7 +109,9 @@ releases:
       type: 1
       name: rainbow.zip
       format: 2
-      debug: dat:mame:0.289
+      debug: |-
+        dat:mame:0.289
+        /var/folders/84/rtrsj7rx07j7w4gf57612s600000gn/T/1589965034
     entries:
     - id: 710281
       asset_id: 108856
@@ -135,17 +137,17 @@ releases:
       asset_id: 108856
       name: 23-001s9-00.bin
       size: 8192
-      blob_id: 322214
+      blob_id: 328937
     - id: 922049
       asset_id: 108856
       name: 23-004m2.8051h.e1
       size: 4096
-      blob_id: 322215
+      blob_id: 328938
     - id: 922050
       asset_id: 108856
       name: upd7220.bin
       size: 256
-      blob_id: 322017
+      blob_id: 328714
   - asset:
       id: 140533
       kind: 3
